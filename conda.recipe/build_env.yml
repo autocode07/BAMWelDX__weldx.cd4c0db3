@@ -1,0 +1,15 @@
+name: build_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.7
+  - setuptools
+  - setuptools_scm
+  - conda-verify
+  - conda-build
+  - mamba
+  - boa
+  - anaconda-client
+  - numpydoc>=0.5
+
