@@ -319,7 +319,6 @@ def reflection_sign(matrix):
         1 or -1 (see description)
 
     """
-    sign = int(np.sign(np.linalg.det(matrix)))
 
     if sign == 0:
         raise ValueError("Invalid transformation")
