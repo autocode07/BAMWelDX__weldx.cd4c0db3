@@ -833,6 +833,7 @@ class LocalCoordinateSystem:
         return cls.from_xyz(vec_x, vec_y, vec_z, coordinates, time, time_ref=time_ref)
 
     @classmethod
+    @classmethod
     def from_yz_and_orientation(
         cls,
         vec_y,
