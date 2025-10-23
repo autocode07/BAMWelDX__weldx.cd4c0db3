@@ -3119,16 +3119,6 @@ class CoordinateSystemManager:
             Transformed data
 
         """
-        if isinstance(data, SpatialData):
-            return SpatialData(
-                coordinates=self.transform_data(
-                    data.coordinates,
-                    source_coordinate_system_name,
-                    target_coordinate_system_name,
-                ),
-                attributes=data.attributes,
-                triangles=data.triangles,
-            )
         if not isinstance(data, xr.DataArray):
             data = xr.DataArray(data, dims=["n", "c"], coords={"c": ["x", "y", "z"]})
 
